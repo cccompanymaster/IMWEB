@@ -1,1 +1,77 @@
-
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>아임웹 친구초대 추천코드 FRNJWU</title>
+<meta name="description" content="아임웹 가입 시 추천코드 FRNJWU 입력하고 친구초대 혜택 받으세요." />
+<meta property="og:title" content="아임웹 친구초대 추천코드 FRNJWU" />
+<meta property="og:description" content="아임웹 가입 시 추천코드 FRNJWU 입력하고 친구초대 혜택 받으세요." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://imweb.me/invite?code=FRNJWU" />
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#f7f9fc;font-family:'Pretendard','Noto Sans KR',-apple-system,sans-serif;color:#1a1a1a}
+  .invite-wrap{max-width:1080px;margin:40px auto;padding:0 20px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+  .badge{display:inline-block;background:#eaf3ff;color:#2563eb;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:16px}
+  .title{font-size:34px;line-height:1.3;font-weight:800;margin:0 0 16px}
+  .point{color:#2563eb}
+  .desc{font-size:15px;line-height:1.7;color:#555;margin:0 0 24px}
+  .code-box{cursor:pointer;user-select:none;background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;border-radius:14px;padding:20px 24px;margin-bottom:16px;box-shadow:0 8px 24px rgba(37,99,235,.25);transition:transform .15s,box-shadow .15s}
+  .code-box:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(37,99,235,.35)}
+  .code-label{font-size:13px;opacity:.85;margin-bottom:4px}
+  .code-value{font-size:32px;font-weight:800;letter-spacing:4px}
+  .code-copy{font-size:13px;opacity:.85;margin-top:6px}
+  .cta-btn{display:inline-block;background:#111;color:#fff;text-decoration:none;padding:14px 28px;border-radius:12px;font-weight:700;font-size:15px;transition:background .15s}
+  .cta-btn:hover{background:#2563eb}
+  .benefits{list-style:none;padding:0;margin:24px 0 0;font-size:14px;color:#444;line-height:2}
+  .invite-right{display:flex;justify-content:center}
+  .card{width:100%;max-width:340px;background:#fff;border:1px solid #eee;border-radius:18px;padding:24px;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+  .card-top{font-size:13px;color:#888;margin-bottom:8px}
+  .card-code{font-size:30px;font-weight:800;letter-spacing:4px;color:#2563eb;cursor:pointer;padding:8px 0}
+  .card-sub{font-size:12px;color:#aaa;margin-bottom:14px}
+  .card-link{display:block;background:#2563eb;color:#fff;text-decoration:none;padding:12px;border-radius:10px;font-weight:700;font-size:14px}
+  .card-link:hover{background:#1d4ed8}
+  .copy-toast{position:fixed;left:50%;bottom:40px;transform:translateX(-50%) translateY(20px);background:#111;color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:all .25s;z-index:9999}
+  .copy-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  @media (max-width:780px){.invite-wrap{grid-template-columns:1fr;gap:24px}.title{font-size:26px}.code-value{font-size:26px}}
+</style>
+</head>
+<body>
+<div class="invite-wrap">
+  <div class="invite-left">
+    <div class="badge">아임웹 친구 초대 이벤트</div>
+    <h1 class="title">쇼핑몰·홈페이지 제작은<br/><span class="point">아임웹</span>으로 시작하세요</h1>
+    <p class="desc">아래 추천 코드 입력 시 <b>친구초대 혜택</b>을 받을 수 있습니다.<br/>코드 박스를 <b>클릭하면 자동으로 복사</b>됩니다.</p>
+    <div class="code-box" onclick="copyInviteCode()">
+      <div class="code-label">추천 코드</div>
+      <div class="code-value">FRNJWU</div>
+      <div class="code-copy">📋 클릭하여 복사</div>
+    </div>
+    <a class="cta-btn" href="https://imweb.me/invite?code=FRNJWU" target="_blank" rel="noopener">아임웹 가입하고 혜택 받기 →</a>
+    <ul class="benefits">
+      <li>✅ 신규 가입 시 추천인 코드 입력</li>
+      <li>✅ 14일 무료 체험 + 친구초대 혜택</li>
+      <li>✅ 노코드로 쇼핑몰·홈페이지 제작</li>
+    </ul>
+  </div>
+  <div class="invite-right">
+    <div class="card">
+      <div class="card-top">아임웹 추천 코드</div>
+      <div class="card-code" onclick="copyInviteCode()">FRNJWU</div>
+      <div class="card-sub">클릭하면 복사됩니다</div>
+      <a class="card-link" href="https://imweb.me/invite?code=FRNJWU" target="_blank" rel="noopener">지금 가입하기</a>
+    </div>
+  </div>
+</div>
+<div id="copyToast" class="copy-toast">추천 코드가 복사되었습니다 ✅</div>
+<script>
+function copyInviteCode(){
+  var code="FRNJWU",toast=document.getElementById("copyToast");
+  function show(){toast.classList.add("show");setTimeout(function(){toast.classList.remove("show")},1600)}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(code).then(show)}
+  else{var ta=document.createElement("textarea");ta.value=code;ta.style.position="fixed";ta.style.left="-9999px";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");show()}catch(e){}document.body.removeChild(ta)}
+}
+</script>
+</body>
+</html>
